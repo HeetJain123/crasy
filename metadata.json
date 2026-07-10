@@ -1,0 +1,6 @@
+{
+  "name": "Folder.1",
+  "description": "Secure end-to-end encrypted messenger with secure file transfer and built-in encrypted VPN status tracker for safe, anonymous 2-person communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
